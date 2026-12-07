@@ -500,7 +500,7 @@ function renderAtsResume({ profile, role, variants, currentFile }) {
 }
 
 export function listVariants() {
-  return [
+  const base = [
     {
       id: "senior-software-engineer",
       roleFile: "content/senior-software-engineer.json",
@@ -556,4 +556,12 @@ export function listVariants() {
       label: "Lead · ATS",
     },
   ];
+  const relocation = base.map((v) => ({
+    ...v,
+    relocation: true,
+    file: v.file.replace(".html", "-relocation.html"),
+    pdf: v.pdf.replace(".pdf", "_Relocation.pdf"),
+    label: `${v.label} · Relocation`,
+  }));
+  return [...base, ...relocation];
 }

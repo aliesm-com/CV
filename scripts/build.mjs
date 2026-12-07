@@ -22,9 +22,15 @@ function writeHtml(variants) {
       roleCache.set(variant.roleFile, readJson(variant.roleFile));
     }
 
+    let vProfile = profile;
+    let vRole = roleCache.get(variant.roleFile);
+    if (variant.relocation) {
+      vProfile = { ...profile, location: profile.locationRelocation || profile.location };
+      vRole = { ...vRole, summary: vRole.summaryRelocation || vRole.summary };
+    }
     const html = renderResume({
-      profile,
-      role: roleCache.get(variant.roleFile),
+      profile: vProfile,
+      role: vRole,
       showPhoto: variant.showPhoto,
       mode: variant.mode || "designed",
       variants,

@@ -2,8 +2,8 @@
   "name": "Ali Esmaeili",
   "phone": "+98 (936) 594-6736",
   "showPhone": false,
-  "email": "Hi@aliesm.com",
-  "location": "Iran · Open to relocation",
+  "email": "fromiran98@gmail.com",
+  "location": "Iran (UTC+3:30) · Remote / Contract",
   "links": {
     "linkedin": "https://www.linkedin.com/in/aliesm-com/",
     "github": "https://github.com/aliesm-com",
@@ -11,8 +11,14 @@
   },
   "photo": "assets/photo.jpg",
   "languages": [
-    { "name": "English", "level": "Professional working proficiency" },
-    { "name": "Persian", "level": "Native" }
+    {
+      "name": "English",
+      "level": "Professional working proficiency"
+    },
+    {
+      "name": "Persian",
+      "level": "Native"
+    }
   ],
   "education": [
     {
@@ -51,7 +57,7 @@
     },
     {
       "name": "perfometrics",
-      "description": "Website performance metrics toolkit (PyPI)",
+      "description": "Website performance metrics toolkit (PyPI, 5K+ downloads)",
       "url": "https://github.com/aliesm-com/perfometrics",
       "type": "opensource"
     },
@@ -60,30 +66,6 @@
       "description": "GitHub release to FTP uploader",
       "url": "https://github.com/aliesm-com/FtpHook",
       "type": "opensource"
-    },
-    {
-      "name": "khalifechi.com",
-      "description": "Enterprise web platform",
-      "url": "https://khalifechi.com",
-      "type": "enterprise"
-    },
-    {
-      "name": "alizade-watchgallery.com",
-      "description": "Enterprise e-commerce / retail web platform",
-      "url": "https://alizade-watchgallery.com",
-      "type": "enterprise"
-    },
-    {
-      "name": "bencoshoes.ir",
-      "description": "Enterprise e-commerce web platform",
-      "url": "https://bencoshoes.ir",
-      "type": "enterprise"
-    },
-    {
-      "name": "therahome.ir",
-      "description": "Enterprise web platform",
-      "url": "https://therahome.ir",
-      "type": "enterprise"
     },
     {
       "name": "dastres.net",
@@ -110,19 +92,10 @@
       "url": "https://www.coursera.org/account/accomplishments/verify/ZVGLNKKB9R5M"
     },
     {
-      "name": "Using Python to Interact with the Operating System",
-      "issuer": "Google · Coursera",
-      "url": "https://www.coursera.org/account/accomplishments/verify/9G8RBKWKDER5"
-    },
-    {
       "name": "Linux — Task Oriented Course",
       "issuer": "Quera College · Perfect",
       "url": "https://quera.org/certificate/I8jt0QvH/"
-    },
-    {
-      "name": "Web Design for Everybody",
-      "issuer": "University of Michigan · Coursera",
-      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/Z6FYUWBX5D9N"
     }
-  ]
+  ],
+  "locationRelocation": "Karaj, Iran · Open to relocation"
 }
