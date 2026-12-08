@@ -563,5 +563,12 @@ export function listVariants() {
     pdf: v.pdf.replace(".pdf", "_Relocation.pdf"),
     label: `${v.label} · Relocation`,
   }));
-  return [...base, ...relocation];
+  const iran = base.map((v) => ({
+    ...v,
+    iran: true,
+    file: v.file.replace(".html", "-iran.html"),
+    pdf: v.pdf.replace(".pdf", "_Iran.pdf"),
+    label: `${v.label} · Iran (On-site/Hybrid)`,
+  }));
+  return [...base, ...relocation, ...iran];
 }

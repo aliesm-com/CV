@@ -28,6 +28,10 @@ function writeHtml(variants) {
       vProfile = { ...profile, location: profile.locationRelocation || profile.location };
       vRole = { ...vRole, summary: vRole.summaryRelocation || vRole.summary };
     }
+    if (variant.iran) {
+      vProfile = { ...profile, location: profile.locationIran || profile.location };
+      vRole = { ...vRole, summary: vRole.summaryIran || vRole.summary };
+    }
     const html = renderResume({
       profile: vProfile,
       role: vRole,
